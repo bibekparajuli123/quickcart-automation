@@ -15,20 +15,22 @@ Automated UI test suite for the QuickCart e-commerce application, built with **P
 | Browser | Google Chrome (latest) |
 
 ## Folder Structure
+
+```text
 week-3/
-├── pages/ # Page Object Model classes
-│ ├── base_page.py # Shared helpers (wait, click, type)
-│ ├── login_page.py
-│ ├── inventory_page.py
-│ ├── cart_page.py
-│ └── checkout_page.py
-├── tests/ # Test cases
-│ ├── test_login.py # 4 tests
-│ ├── test_cart.py # 4 tests
-│ └── test_checkout.py # 4 tests
-├── reports/ # HTML report + failure screenshots
-├── conftest.py # driver fixture + screenshot-on-failure hook
-├── pytest.ini # pytest config + markers
+├── pages/                  # Page Object Model classes
+│   ├── base_page.py        # Shared helpers (wait, click, type)
+│   ├── login_page.py
+│   ├── inventory_page.py
+│   ├── cart_page.py
+│   └── checkout_page.py
+├── tests/                  # Test cases (14 total)
+│   ├── test_login.py       # 6 tests
+│   ├── test_cart.py        # 4 tests
+│   └── test_checkout.py    # 4 tests
+├── reports/                # HTML report + failure screenshots
+├── conftest.py             # driver fixture + screenshot-on-failure hook
+├── pytest.ini              # pytest config + markers
 ├── requirements.txt
 └── README.md
 
